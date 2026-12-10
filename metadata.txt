@@ -1,0 +1,50 @@
+# This file contains metadata for your plugin.
+
+# This file should be included when you package your plugin.# Mandatory items:
+
+[general]
+name=Data Preparation for Machine Learning
+qgisMinimumVersion=3.0
+description=This plugin prepares data for Machine Learning Model Training
+version=0.1
+author=Yafet Birhanu
+email=yafet.birhanu@gmail.com
+
+about=Preserving spatial relationships and neighborhood information is a challenge during data preparation for machine learning model training. This plugin compiles four algorithms to extract data based on relationships within the same spatial layer. Terrain Property: Extracts statistics for each raster grid cell at a defined scale and sampling rate. Accessibility: Calculates the accessibility of locations from nearby roads, accounting for additional costs caused by gradients. Road Distance: Calculates distances from a source along a road network. Proximity: Calculates the straight-line (Euclidean) distance from locations to the nearest road. Prepared data can be exported to a CSV file for analysis outside QGIS.
+
+license=GPL-2.0-or-later
+
+tracker=https://github.com/YafetB
+repository=https://github.com/YafetB
+# End of mandatory metadata
+
+# Recommended items:
+
+hasProcessingProvider=yes
+# Uncomment the following line and add your changelog:
+# changelog=
+
+# Tags are comma separated with spaces allowed
+tags=python
+
+homepage=https://github.com/YafetB
+category=Plugins
+icon=icons\provider.svg
+# experimental flag
+experimental=False
+
+
+# deprecated flag (applies to the whole plugin, not just a single version)
+deprecated=False
+
+# Since QGIS 3.8, a comma separated list of plugins to be installed
+# (or upgraded) can be specified.
+# Check the documentation for more information.
+# plugin_dependencies=
+
+Category of the plugin: Raster, Vector, Database or Web
+# category=
+
+# If the plugin can run on QGIS Server.
+server=False
+

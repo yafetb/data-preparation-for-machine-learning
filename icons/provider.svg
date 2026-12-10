@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 460" width="920" height="920">
+  <defs>
+    <clipPath id="tile-a"><rect x="13" y="136" width="70" height="71" rx="12"/></clipPath>
+    <clipPath id="tile-b"><rect x="133" y="136" width="70" height="71" rx="12"/></clipPath>
+    <clipPath id="tile-c"><rect x="375" y="136" width="70" height="71" rx="12"/></clipPath>
+    <clipPath id="tile-d"><rect x="375" y="256" width="70" height="71" rx="12"/></clipPath>
+    <clipPath id="tile-e"><rect x="133" y="377" width="70" height="70" rx="12"/></clipPath>
+  </defs>
+  <!-- Top row -->
+  <g fill="#4A4A31">
+    <rect x="254" y="14" width="70" height="71" rx="12"/>
+    <rect x="375" y="14" width="70" height="71" rx="12"/>
+  </g>
+  <!-- Second row -->
+  <rect x="13" y="136" width="70" height="71" rx="12" fill="none" stroke="#FFFFFF" stroke-width="1.2"/>
+  <g clip-path="url(#tile-b)">
+    <rect x="133" y="136" width="70" height="71" fill="#4A4A31"/>
+    <path d="M203 158 C184 172 164 188 155 207 L203 207 Z" fill="#A57321"/>
+  </g>
+  <rect x="254" y="136" width="70" height="71" rx="12" fill="#A57321"/>
+  <g clip-path="url(#tile-c)">
+    <rect x="375" y="136" width="70" height="71" fill="#4A4A31"/>
+    <path d="M375 162 C395 174 420 196 432 207 L375 207 Z" fill="#A57321"/>
+  </g>
+  <!-- Third row -->
+  <rect x="13" y="256" width="69" height="71" rx="12" fill="#4A4A31"/>
+  <rect x="133" y="256" width="70" height="71" rx="12" fill="#A57321"/>
+  <circle cx="289.5" cy="292.5" r="59.5" fill="#F79C19"/>
+  <g clip-path="url(#tile-d)">
+    <rect x="375" y="256" width="70" height="71" fill="#A57321"/>
+    <path d="M438 256 L445 256 L445 327 L438 327 C444 306 443 279 438 256Z" fill="#4A4A31"/>
+  </g>
+  <!-- Bottom row -->
+  <rect x="13" y="377" width="69" height="70" rx="12" fill="#4A4A31"/>
+  <g clip-path="url(#tile-e)">
+    <rect x="133" y="377" width="70" height="70" fill="#4A4A31"/>
+    <path d="M160 377 L203 377 L203 409 C185 399 171 388 160 377Z" fill="#A57321"/>
+  </g>
+  <rect x="254" y="377" width="70" height="70" rx="12" fill="#A57321"/>
+  <rect x="375" y="377" width="70" height="70" rx="12" fill="#4A4A31"/>
+  <path d="M375 410 C388 400 400 389 411 377 L375 377 Z" fill="#A57321"/>
+</svg>
